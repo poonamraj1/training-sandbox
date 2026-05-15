@@ -35,6 +35,7 @@ When adding or updating documentation:
 - Always proofread before committing
 - Always dress to impress
 - Demoing a merge conflict
+- Test merge1
 
 ## Contact
 
